@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdownの脚注の書き方と表示方法：構文と注意点 · MD Reader</title>
+<meta name="description" content="Markdownで脚注を記述するには本文に[^1]、別行に[^1]:と書きます。基本構文や複数行にわたる注釈の書き方、崩れてしまうよくある原因、そしてAndroidスマートフォンで脚注付きのMarkdownファイルをきれいに表示・編集する方法を分かりやすく解説します。">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-footnotes/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-footnotes/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-footnotes/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-footnotes/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-footnotes/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Markdownの脚注の書き方と表示方法：構文と注意点 · MD Reader">
+<meta property="og:description" content="Markdownで脚注を記述するには本文に[^1]、別行に[^1]:と書きます。基本構文や複数行にわたる注釈の書き方、崩れてしまうよくある原因、そしてAndroidスマートフォンで脚注付きのMarkdownファイルをきれいに表示・編集する方法を分かりやすく解説します。">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-footnotes/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Markdownの脚注の書き方と表示方法：構文と注意点", "description": "Markdownで脚注を記述するには本文に[^1]、別行に[^1]:と書きます。基本構文や複数行にわたる注釈の書き方、崩れてしまうよくある原因、そしてAndroidスマートフォンで脚注付きのMarkdownファイルをきれいに表示・編集する方法を分かりやすく解説します。", "inLanguage": "ja", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-footnotes/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/ja/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/ja/guides/">ガイド</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dja%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Playで手に入れよう</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/ja/">ホーム</a> › <a href="/md-reader-site/ja/guides/">ガイド</a></nav>
+<article class="doc">
+<h1>Markdownの脚注の書き方と表示方法：構文と注意点</h1>
+<p class="meta">更新日: <time datetime="2026-11-29">2026-11-29</time></p>
+<p>Markdownで脚注を追加するには、注釈を付けたい場所に <code>[^1]</code> のようなマーカーを置き、別の行に <code>[^1]:</code> で始まる注釈本文を記述します。脚注に対応したアプリであれば、本文中には小さな上付き数字が表示され、ファイル内のどこに注釈本文を書いたかに関わらず、文書の末尾にまとめて表示されます。</p>
+<p>脚注は、出典情報や補足説明、本文の流れを遮ってしまう用語の定義などを書くのにとても便利です。ただし、Markdownの初期仕様（オリジナル仕様）には含まれていないため、すべてのアプリやビューアが脚注に対応しているわけではありません。この記事では、基本的な構文、表示が崩れるよくあるミス、そしてAndroidスマートフォンで脚注をきれいに読む方法を解説します。</p>
+<h2>基本的な構文</h2>
+<p>脚注は、本文内に置く「<strong>マーカー</strong>」と、ファイル内のどこかに置く「<strong>定義（注釈本文）</strong>」の2つの部分で構成されます。</p>
+<pre><code class="language-markdown">冬期は図書館の閉館時間が早まります。[^1]
+
+[^1]: 図書館の開館時間案内ページより。
+</code></pre>
+<p>マーカーは単語や句読点の直後にスペースを空けずに配置します。定義は行の先頭から始め、マーカーと同じラベルの後にコロン（<code>:</code>）と半角スペースを1つ入れます。</p>
+<p>GitHubの<a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">書き方とフォーマットのガイド</a>にも記載されている通り、定義をどこに書いても実際の表示位置は変わりません。段落のすぐ下に定義を書いても、最終的には文書の最下部にまとめて表示されます。下書き中は段落の直下に定義を書いておく方が編集しやすいため、そうした配置にして表示はアプリ側に任せる書き方もよく使われます。</p>
+<h2>複数行にわたる脚注の書き方</h2>
+<p>1つの脚注内で改行して複数行にする場合、GitHubのガイドでは行末に半角スペースを2つ入れる方法が推奨されています。</p>
+<pre><code class="language-markdown">脚注は複数行にわたって書くこともできます。[^2]
+
+[^2]: 脚注の1行目です。  
+ここが2行目になります。
+</code></pre>
+<p>末尾の半角スペース2つは画面上では見えないため、誤って消してしまいがちです。エディタによっては行末の空白を自動的に削除するものもあります。もし2行目が1行目とつながって表示されてしまう場合は、行末のスペースが残っているか確認してみてください。</p>
+<h2>よくある間違いと原因</h2>
+<p>脚注がうまく認識されない場合、大半は次のいずれかが原因です。</p>
+<ul>
+<li><strong>マーカーの前にスペースがある。</strong> マーカーは直前の文字にくっつけて記述します。<code>単語 [^1]</code> ではなく <code>単語[^1]</code> と書いてください。</li>
+<li><strong>マーカーと定義のラベルが一致していない。</strong> 本文の <code>[^1]</code> には、定義側の <code>[^1]:</code> が必要です。入力ミスがあると、マーカーは単なる普通の文字列として表示されます。</li>
+<li><strong>定義が存在しない。</strong> マーカーに対応する注釈本文が書かれていないと、角括弧を含めてそのまま文字列として表示されます。</li>
+<li><strong>コロンが抜けている。</strong> <code>[^1] 注釈文</code> では定義になりません。必ず <code>[^1]: 注釈文</code> とコロンを付けてください。</li>
+<li><strong>対応していない場所で書いている。</strong> GitHubのガイドによると、通常のMarkdownでは機能する脚注も、GitHubのWiki機能ではサポートされていません。</li>
+</ul>
+<p>文書内に <code>[^1]</code> という記号がそのまま表示されてしまう場合は、まず上記をチェックしてください。記述がすべて正しいにもかかわらず崩れる場合は、使用しているアプリが脚注の表示に対応していない可能性が高いです。なお、ファイル全体で <code>#</code> や <code>**</code> などの記号がそのまま表示される場合は別の原因が考えられます。<a href="../md-file-shows-symbols/">.mdファイルで記号がそのまま表示される原因</a>をご覧ください。</p>
+<h2>脚注を使うべき場面</h2>
+<p>脚注は、読者が興味を持てば確認する程度で、すぐに読む必要はない補足情報に適しています。</p>
+<ul>
+<li>数値や引用の出典・ソース</li>
+<li>専門用語の簡単な定義</li>
+<li>本文の流れを乱してしまうちょっとした補足</li>
+</ul>
+<p>警告や注意事項など、読者が必ず目を通さなければならない重要な情報には脚注を使うべきではありません。そうした内容には、常に視界に入る <code>&gt; [!WARNING]</code> のようなコールアウトを使用するのが適しています。<a href="../markdown-cheat-sheet/">Markdownチートシート</a>では両方の記述例を確認できます。</p>
+<h2>Androidスマホで脚注付き文書を読む方法</h2>
+<p>一般的なテキストエディタや多くのファイルビューアアプリでは、脚注が <code>[^1]</code> のような文字列のまま表示されてしまいます。きれいに整形された状態で読むには次の手順で行います。</p>
+<ol>
+<li><strong>MD Reader</strong> で <code>.md</code> ファイルを開きます。Filesアプリや「マイファイル」、ダウンロード、Google DriveでファイルをタップしてMD Readerを選択するか、アプリ内の「<strong>ファイルを開く</strong>」を使用します。</li>
+<li>作成中のテキストをさっと確認したい場合は、クリップボードにコピーして「<strong>貼り付けて文書を作成</strong>」を使います。</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dja%26utm_campaign%3Dmarkdown-footnotes" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Playで手に入れよう</span></a></p>
+<p>MD Readerは、GitHub Flavored Markdownに準拠した脚注のレンダリングに対応しており、テーブル（表）やチェックリスト、コードブロックも正しく表示されます。これらの機能はすべて無料で、完全オフラインで動作します。インターネット接続権限を持たないアプリのため、文書の内容が端末の外に送信される心配はありません。長い文書内で特定の注釈を探したいときは、「<strong>文書内を検索</strong>」が役立ちます。</p>
+<p>脚注を修正したい場合は「<strong>編集</strong>」をタップします。スラッシュ（<code>/</code>）メニューには見出しやリスト、テーブルなどが用意されていますが、脚注の項目はありません。そのため新しい脚注を追加する際は、「<strong>Markdown 原文で編集</strong>」に切り替えてマーカーと定義を直接入力してください。「<strong>保存</strong>」をタップすると元のファイルに変更が上書き保存されます。詳しい編集手順は<a href="../edit-markdown-without-syntax/">記号を使わずにMarkdownを編集する方法</a>で解説しています。</p>
+<p>注意点として、パソコン上にあるファイルをスマホにコピーして編集した場合、変更されるのはスマホ内のコピーファイルのみです。アプリ側で自動同期する機能はないため、編集が終わったらファイルをパソコン側へ送り直すのを忘れないようにしてください。</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>MD Readerを試す</strong><p>Android用の無料Markdownビューア＆エディタ。アカウント不要、広告なし、インターネット権限なし。</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dja%26utm_campaign%3Dmarkdown-footnotes" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Playで手に入れよう</span></a><small>無料 · Proは買い切り · 広告なし</small></div></aside>
+<section class="related"><h2>関連ガイド</h2><ul class="guides"><li><a href="/md-reader-site/ja/guides/markdown-cheat-sheet/">Markdownチートシート：基本記法とコピーできる実例</a><span>見出し、太字、リスト、チェックリスト、リンク、コード、表、コールアウト、脚注などの基本構文を実例付きで解説。Androidで綺麗にプレビュー・編集する方法も紹介します。</span></li><li><a href="/md-reader-site/ja/guides/md-file-shows-symbols/">Markdown ファイルで # や ** が消えない理由と対策</a><span>Android で .md ファイルを開いたときに # や ** がそのまま表示されてしまう理由と、きれいにフォーマットして閲覧する方法を解説します。</span></li><li><a href="/md-reader-site/ja/guides/edit-markdown-without-syntax/">Markdown の書き方を知わずにファイルを編集する方法</a><span>Android で普通の説明文書のように .md ファイルを編集できます。装飾されたページに直接入力すると、自動で Markdown の記号に変換されます。</span></li><li><a href="/md-reader-site/ja/guides/obsidian-notes-on-android/">AndroidでObsidianアプリを使わずにノートを読む方法</a><span>Obsidianの保管庫（Vault）は.mdファイルのフォルダにすぎないため、AndroidのMarkdownビューアでノートを開けます。アプリをインストールせずにAndroidでObsidianノートを読む手順や、見た目の違い、注意点を解説します。</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD ReaderはAndroid用のオフラインMarkdownビューア＆エディタです。</p>
+  <p><a href="/md-reader-site/ja/guides/">すべてのガイド</a> · <a href="/md-reader-site/privacy/">プライバシーポリシー</a> · お問い合わせ: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="言語"><a href="/md-reader-site/guides/markdown-footnotes/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/markdown-footnotes/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-footnotes/" hreflang="ja" aria-current="true">日本語</a><a href="/md-reader-site/es/guides/markdown-footnotes/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-footnotes/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>
