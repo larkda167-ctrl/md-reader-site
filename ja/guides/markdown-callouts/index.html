@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown のコールアウト：注意・警告ボックスの書き方 · MD Reader</title>
+<meta name="description" content="&gt; [!NOTE] や &gt; [!WARNING] を使って Markdown にコールアウトを追加する方法。GitHub の 5 つの種類と Obsidian の違いを解説。">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-callouts/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-callouts/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-callouts/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-callouts/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-callouts/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Markdown のコールアウト：注意・警告ボックスの書き方 · MD Reader">
+<meta property="og:description" content="&gt; [!NOTE] や &gt; [!WARNING] を使って Markdown にコールアウトを追加する方法。GitHub の 5 つの種類と Obsidian の違いを解説。">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-callouts/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Markdown のコールアウト：注意・警告ボックスの書き方", "description": "> [!NOTE] や > [!WARNING] を使って Markdown にコールアウトを追加する方法。GitHub の 5 つの種類と Obsidian の違いを解説。", "inLanguage": "ja", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-callouts/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/ja/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/ja/guides/">ガイド</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dja%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Playで手に入れよう</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/ja/">ホーム</a> › <a href="/md-reader-site/ja/guides/">ガイド</a></nav>
+<article class="doc">
+<h1>Markdown のコールアウト：注意・警告ボックスの書き方</h1>
+<p class="meta">更新日: <time datetime="2026-12-03">2026-12-03</time></p>
+<p>Markdown でコールアウトを作成するには、引用の先頭に <code>&gt; [!NOTE]</code> や <code>&gt; [!WARNING]</code> のように角括弧で囲んだ種類を指定し、次の行からも <code>&gt;</code> を付けてテキストを記述します。コールアウトに対応しているアプリでは、強調表示されたボックスとして表示されます。対応していないアプリでは、通常の引用として表示され、<code>[!NOTE]</code> というテキストがそのまま残ります。</p>
+<p>コールアウトは、アラートやアドモニションとも呼ばれます。これらは本来の Markdown 形式の一部ではなく追加機能であるため、詳細な仕様はアプリによって異なります。</p>
+<h2>基本的な構文</h2>
+<pre><code class="language-markdown">&gt; [!WARNING]
+&gt; 端末をリセットする前に写真をバックアップしてください。
+</code></pre>
+<p>要素は次の 2 つです：</p>
+<ul>
+<li><strong>マーカー：</strong> 引用の最初の行に <code>[!WARNING]</code> を記述します。感嘆符（!）は必須です。</li>
+<li><strong>テキスト：</strong> 2 行目以降はすべての行の先頭に <code>&gt;</code> を付けます。通常の引用と同様に、太字、リンク、リストを使用できます。</li>
+</ul>
+<p>同じボックス内に 2 つ目の段落を追加するには、間を <code>&gt;</code> のみの行で区切ります：</p>
+<pre><code class="language-markdown">&gt; [!NOTE]
+&gt; オフィスは金曜日にお休みをいただきます。
+&gt;
+&gt; メールでのお問い合わせには引き続き対応いたします。
+</code></pre>
+<h2>GitHub で使える 5 つの種類</h2>
+<p>GitHub の<a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">フォーマットガイド</a>には、5 つの種類が記載されています。Microsoft のドキュメントサイトでも同じ 5 つの名称が使用されています。</p>
+<table>
+<thead>
+<tr>
+<th>種類</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[!NOTE]</code></td>
+<td>斜め読みする人にとっても重要な情報</td>
+</tr>
+<tr>
+<td><code>[!TIP]</code></td>
+<td>作業を簡単にするアドバイス</td>
+</tr>
+<tr>
+<td><code>[!IMPORTANT]</code></td>
+<td>目的を達成するために読者が知るべきこと</td>
+</tr>
+<tr>
+<td><code>[!WARNING]</code></td>
+<td>すぐに対応が必要な問題</td>
+</tr>
+<tr>
+<td><code>[!CAUTION]</code></td>
+<td>操作に伴うリスクや望ましくない結果</td>
+</tr>
+</tbody>
+</table>
+<p>ファイルの読み込み環境が不明な場合は、この 5 つに留めておくのが無難です。</p>
+<h2>Obsidian での違い</h2>
+<p>メモアプリの Obsidian では、基本的な形式に加えて独自の拡張機能が提供されています。公式の<a href="https://obsidian.md/help/callouts">コールアウトページ</a>によると、次のような違いがあります：</p>
+<ul>
+<li><strong>その他の種類：</strong> <code>info</code>、<code>todo</code>、<code>success</code>、<code>question</code>、<code>danger</code>、<code>example</code> などを使用できます。未知の種類はノートとして表示されます。</li>
+<li><strong>独自のタイトル：</strong> マーカーの後にテキストを追加すると、<code>&gt; [!tip] 開始する前に</code> のようにタイトルになります。</li>
+<li><strong>折りたたみ：</strong> マーカーの直後に <code>-</code> を付けると折りたたまれた状態で始まり、<code>+</code> を付けると展開された状態で折りたたみ可能になります。</li>
+</ul>
+<p>GitHub のガイドにはこれらの拡張機能についての記載はありません。両方の環境で正しく表示させたい場合は、マーカーを 1 行だけで記述し、タイトルのテキストは本文の最初の文として記述してください。</p>
+<h2>コールアウトがボックスとして表示されない理由</h2>
+<p>次のポイントを順番に確認してください：</p>
+<ol>
+<li><strong>感嘆符が抜けている。</strong> <code>[NOTE]</code> は単なる括弧内のテキストです。<code>[!NOTE]</code> である必要があります。</li>
+<li><strong><code>&gt;</code> が抜けている。</strong> マーカーとテキストの両方に <code>&gt;</code> が必要です。</li>
+<li><strong>マーカーの後にテキストが続いている。</strong> Obsidian 以外の環境では、テキストを次の行に移動してみてください。</li>
+<li><strong>サポートされていない種類を使っている。</strong> 上記の 5 つのいずれかに置き換えてください。</li>
+<li><strong>他の要素の中に含まれている。</strong> GitHub では、アラートを他の要素の中にネストすることはできないため、ボックスをリストや引用の外に移動してください。</li>
+</ol>
+<p>これらがすべて正しく設定されているにもかかわらず表示されない場合は、そのアプリがコールアウトに対応していません。引用としてテキストは問題なく読めるため、情報が失われることはありません。</p>
+<h2>控えめに使用する</h2>
+<p>カラフルなボックスがページに溢れていると、どのボックスも目立たなくなってしまいます。GitHub では、記事ごとに 1 つか 2 つに留め、連続して配置しないことを推奨しています。それぞれのボックスは 1 文か 2 文程度に収めましょう。出典や補足情報については、<a href="../markdown-footnotes/">脚注</a>のほうがすっきりとまとまります。</p>
+<h2>Android でコールアウトを読んで編集する</h2>
+<p><strong>MD Reader</strong> を使うと、<code>&gt; [!NOTE]</code> などのコールアウトがテーブル、チェックリスト、コードブロックと共に綺麗にフォーマットされて表示されます。この機能は無料で、オフラインでも動作します。</p>
+<ul>
+<li><strong>ファイルを読むには：</strong> ファイルアプリからファイルをタップして MD Reader を選択するか、アプリ内の<strong>ファイルを開く</strong>を使用します。</li>
+<li><strong>作成したコールアウトを確認するには：</strong> テキストをコピーし、メニューから<strong>クリップボードから貼り付け</strong>を選択します。</li>
+</ul>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dja%26utm_campaign%3Dmarkdown-callouts" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Playで手に入れよう</span></a></p>
+<p>コールアウトを追加するには、<strong>編集</strong>をタップし、<strong>Markdown 原文で編集</strong>に切り替えて手動でコードを入力します。「/」メニューには通常の引用はありますが、コールアウトの項目はありません。<strong>保存</strong>をタップすると変更内容が元のファイルに書き込まれます。ファイルが読み取り専用の場合は、コピーの保存先を尋ねられます。</p>
+<p>パソコンからファイルを転送した場合、変更されるのはスマートフォン上のコピーのみです。アプリに同期機能はないため、編集が終わったらファイルをパソコンに戻してください。その他の構文については、<a href="../markdown-cheat-sheet/">Markdown チートシート</a>をご覧ください。</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>MD Readerを試す</strong><p>Android用の無料Markdownビューア＆エディタ。アカウント不要、広告なし、インターネット権限なし。</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ja&amp;referrer=utm_source%3Dsite%26utm_medium%3Dja%26utm_campaign%3Dmarkdown-callouts" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Playで手に入れよう</span></a><small>無料 · Proは買い切り · 広告なし</small></div></aside>
+<section class="related"><h2>関連ガイド</h2><ul class="guides"><li><a href="/md-reader-site/ja/guides/markdown-cheat-sheet/">Markdownチートシート：基本記法とコピーできる実例</a><span>見出し、太字、リスト、チェックリスト、リンク、コード、表、コールアウト、脚注などの基本構文を実例付きで解説。Androidで綺麗にプレビュー・編集する方法も紹介します。</span></li><li><a href="/md-reader-site/ja/guides/markdown-footnotes/">Markdownの脚注の書き方と表示方法：構文と注意点</a><span>Markdownで脚注を記述するには本文に[^1]、別行に[^1]:と書きます。基本構文や複数行にわたる注釈の書き方、崩れてしまうよくある原因、そしてAndroidスマートフォンで脚注付きのMarkdownファイルをきれいに表示・編集する方法を分かりやすく解説します。</span></li><li><a href="/md-reader-site/ja/guides/obsidian-notes-on-android/">AndroidでObsidianアプリを使わずにノートを読む方法</a><span>Obsidianの保管庫（Vault）は.mdファイルのフォルダにすぎないため、AndroidのMarkdownビューアでノートを開けます。アプリをインストールせずにAndroidでObsidianノートを読む手順や、見た目の違い、注意点を解説します。</span></li><li><a href="/md-reader-site/ja/guides/readme-md-viewer-android/">Android で README.md を読む方法</a><span>Android スマホで README.md ファイルを開く方法。見出し、テーブル、コードブロックのハイライト付きで快適に読めます。</span></li><li><a href="/md-reader-site/ja/guides/edit-markdown-without-syntax/">Markdown の書き方を知わずにファイルを編集する方法</a><span>Android で普通の説明文書のように .md ファイルを編集できます。装飾されたページに直接入力すると、自動で Markdown の記号に変換されます。</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD ReaderはAndroid用のオフラインMarkdownビューア＆エディタです。</p>
+  <p><a href="/md-reader-site/ja/guides/">すべてのガイド</a> · <a href="/md-reader-site/privacy/">プライバシーポリシー</a> · お問い合わせ: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="言語"><a href="/md-reader-site/guides/markdown-callouts/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/markdown-callouts/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-callouts/" hreflang="ja" aria-current="true">日本語</a><a href="/md-reader-site/es/guides/markdown-callouts/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-callouts/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>

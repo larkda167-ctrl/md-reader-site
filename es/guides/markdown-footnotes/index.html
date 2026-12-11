@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notas al pie en Markdown: cómo escribirlas y verlas · MD Reader</title>
+<meta name="description" content="Escribe una nota al pie con [^1] en el texto y [^1]: en su propia línea. Aprende la sintaxis, notas multilínea y cómo verlas.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-footnotes/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-footnotes/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-footnotes/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-footnotes/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-footnotes/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Notas al pie en Markdown: cómo escribirlas y verlas · MD Reader">
+<meta property="og:description" content="Escribe una nota al pie con [^1] en el texto y [^1]: en su propia línea. Aprende la sintaxis, notas multilínea y cómo verlas.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-footnotes/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Notas al pie en Markdown: cómo escribirlas y verlas", "description": "Escribe una nota al pie con [^1] en el texto y [^1]: en su propia línea. Aprende la sintaxis, notas multilínea y cómo verlas.", "inLanguage": "es", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-footnotes/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/es/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/es/guides/">Guías</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=es&amp;referrer=utm_source%3Dsite%26utm_medium%3Des%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponible en Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/es/">Inicio</a> › <a href="/md-reader-site/es/guides/">Guías</a></nav>
+<article class="doc">
+<h1>Notas al pie en Markdown: cómo escribirlas y verlas</h1>
+<p class="meta">Actualizado: <time datetime="2026-11-29">2026-11-29</time></p>
+<p>Para añadir una nota al pie en Markdown, coloca un marcador como <code>[^1]</code> donde corresponda y escribe la nota en su propia línea empezando por <code>[^1]:</code>. Una aplicación compatible con notas al pie muestra un pequeño número superíndice en el texto y recopila las notas al final del documento, sin importar dónde las hayas escrito en el archivo.</p>
+<p>Las notas al pie son muy útiles para fuentes, comentarios breves y definiciones que interrumpirían una frase. Sin embargo, no forman parte del Markdown original, por lo que no todas las aplicaciones las entienden. Esta guía cubre la sintaxis, los errores que la estropean y cómo leer notas al pie correctamente en un teléfono Android.</p>
+<h2>La sintaxis básica</h2>
+<p>Una nota al pie tiene dos partes: el <strong>marcador</strong> en tu frase y la <strong>definición</strong> en otra parte del archivo.</p>
+<pre><code class="language-markdown">La biblioteca cierra pronto en invierno.[^1]
+
+[^1]: Página de horarios de apertura de la biblioteca.
+</code></pre>
+<p>El marcador va justo después de la palabra o signo de puntuación, sin espacio. La definición empieza al principio de una línea, con la misma etiqueta seguida de dos puntos y un espacio.</p>
+<p>La <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">guía de escritura y formato</a> de GitHub señala que el lugar donde pongas la definición no cambia dónde aparece: puedes escribirla justo debajo del párrafo y aun así se mostrará al final. Muchas personas mantienen las definiciones junto a la frase mientras redactan, ya que es más fácil de editar, y dejan que la aplicación haga el traslado.</p>
+<h2>Notas que ocupan varias líneas</h2>
+<p>Para empezar una línea nueva dentro de una nota al pie, la guía de GitHub indica que debes terminar la línea con dos espacios:</p>
+<pre><code class="language-markdown">Una nota al pie puede ser más larga.[^2]
+
+[^2]: Primera línea de la nota.  
+Esta es la segunda línea.
+</code></pre>
+<p>Los dos espacios finales son invisibles, lo que hace que se pierdan con facilidad. Algunos editores eliminan automáticamente los espacios al final de las líneas. Si tu segunda línea se junta con la primera, normalmente esa es la causa.</p>
+<h2>Errores comunes</h2>
+<p>La mayoría de las notas al pie rotas se deben a uno de estos motivos:</p>
+<ul>
+<li><strong>Un marcador suelto.</strong> Adjunta el marcador a la palabra a la que pertenece: escribe <code>palabra[^1]</code>, no <code>palabra [^1]</code>.</li>
+<li><strong>Etiquetas que no coinciden.</strong> <code>[^1]</code> en el texto necesita <code>[^1]:</code> en la definición. Un error tipográfico deja el marcador como texto plano.</li>
+<li><strong>Falta la definición.</strong> Un marcador sin nota se muestra tal cual se escribió, con corchetes y todo.</li>
+<li><strong>Sin dos puntos.</strong> <code>[^1] Mi nota</code> no es una definición. Necesita <code>[^1]: Mi nota</code>.</li>
+<li><strong>El lugar equivocado.</strong> La guía de GitHub indica que las notas al pie no son compatibles con las wikis, aunque funcionen en otros Markdown de GitHub.</li>
+</ul>
+<p>Si ves <code>[^1]</code> impreso literalmente en un documento, revisa esto primero. Si todo parece correcto, es probable que la aplicación que usas no sea compatible con las notas al pie. Cuando un archivo entero muestra símbolos <code>#</code> y <code>**</code> sin procesar, la causa es diferente: consulta <a href="../md-file-shows-symbols/">por qué un archivo .md muestra símbolos</a>.</p>
+<h2>Cuándo usar una nota al pie</h2>
+<p>Las notas al pie funcionan mejor para cosas que un lector puede querer pero que no necesita de inmediato:</p>
+<ul>
+<li>una fuente para un número o una cita</li>
+<li>una definición breve de un término</li>
+<li>un comentario secundario que rompería la fluidez del párrafo</li>
+</ul>
+<p>Para cualquier cosa que el lector deba ver obligatoriamente, como un aviso, una nota al pie es la herramienta incorrecta. Un cuadro de aviso como <code>&gt; [!WARNING]</code> lo mantiene a la vista. La <a href="../markdown-cheat-sheet/">hoja de trucos de Markdown</a> muestra ambos.</p>
+<h2>Leer notas al pie en un teléfono Android</h2>
+<p>Las aplicaciones de texto plano y muchos visores de archivos muestran las notas al pie como texto <code>[^1]</code> sin formato. Para verlas formateadas:</p>
+<ol>
+<li>Abre el archivo <code>.md</code> en <strong>MD Reader</strong>: tócalo en tu aplicación Archivos, Descargas o Google Drive y elige MD Reader, o usa <strong>Abrir archivo</strong> en la aplicación.</li>
+<li>Para comprobar un fragmento que estás escribiendo, cópialo y usa <strong>Pegar como documento</strong>.</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=es&amp;referrer=utm_source%3Dsite%26utm_medium%3Des%26utm_campaign%3Dmarkdown-footnotes" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponible en Google Play</span></a></p>
+<p>Las notas al pie se renderizan como parte de GitHub Flavored Markdown, junto con tablas, listas de tareas y bloques de código. Esto es gratuito y funciona sin conexión: la aplicación no tiene permiso de internet, por lo que tus notas nunca salen del teléfono. <strong>Buscar en el documento</strong> ayuda cuando buscas una nota en particular en un archivo largo.</p>
+<p>Para cambiar una nota, toca <strong>Editar</strong>. El menú de la barra diagonal ofrece encabezados, listas, tablas y más, pero no incluye un elemento de nota al pie; por lo tanto, para añadir una nueva nota al pie, cambia a <strong>Editar el código Markdown</strong> y escribe el marcador y la definición tú mismo. <strong>Guardar</strong> escribe el cambio de vuelta en el archivo original. Más información en <a href="../edit-markdown-without-syntax/">cómo editar markdown sin usar la sintaxis</a>.</p>
+<p>Una cosa que debes tener en cuenta: si el archivo está en tu ordenador y editas una copia en el teléfono, solo cambia esa copia. La aplicación no se sincroniza, así que vuelve a enviar el archivo cuando termines.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Prueba MD Reader</strong><p>Un visor y editor de Markdown gratis para Android. Sin cuenta, sin anuncios y sin permiso de internet.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=es&amp;referrer=utm_source%3Dsite%26utm_medium%3Des%26utm_campaign%3Dmarkdown-footnotes" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponible en Google Play</span></a><small>Gratis · Pro con pago único · sin anuncios</small></div></aside>
+<section class="related"><h2>Guías relacionadas</h2><ul class="guides"><li><a href="/md-reader-site/es/guides/markdown-cheat-sheet/">Hoja de trucos de Markdown: sintaxis básica y ejemplos</a><span>Breve guía de referencia de Markdown con ejemplos copiables para encabezados, negrita, listas, listas de tareas, enlaces, código y más.</span></li><li><a href="/md-reader-site/es/guides/md-file-shows-symbols/">Por qué tu archivo .md muestra # y ** (y cómo solucionarlo)</a><span>Si un archivo markdown se abre lleno de #, ** y |, se muestra como texto plano. Descubre cómo verlo con formato en Android.</span></li><li><a href="/md-reader-site/es/guides/edit-markdown-without-syntax/">Cómo editar un archivo Markdown sin saber Markdown</a><span>Edita archivos .md en Android como un documento normal. Escribe sobre la página con formato y la app se encargará de los símbolos Markdown.</span></li><li><a href="/md-reader-site/es/guides/obsidian-notes-on-android/">Cómo leer notas de Obsidian en Android sin Obsidian</a><span>Un vault de Obsidian es solo una carpeta de archivos .md. Puedes abrir tus notas en Android con cualquier lector de markdown. Te explicamos cómo.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD Reader es un visor y editor de Markdown sin conexión para Android.</p>
+  <p><a href="/md-reader-site/es/guides/">Todas las guías</a> · <a href="/md-reader-site/privacy/">Política de privacidad</a> · Contacto: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Idioma"><a href="/md-reader-site/guides/markdown-footnotes/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/markdown-footnotes/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-footnotes/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-footnotes/" hreflang="es" aria-current="true">Español</a><a href="/md-reader-site/pt/guides/markdown-footnotes/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>

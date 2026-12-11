@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que é front matter no markdown? O bloco --- explicado · MD Reader</title>
+<meta name="description" content="Front matter é o bloco entre linhas --- no topo de um arquivo markdown. Ele guarda detalhes como título e data. Veja como ler.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-front-matter/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-front-matter/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-front-matter/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-front-matter/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-front-matter/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="O que é front matter no markdown? O bloco --- explicado · MD Reader">
+<meta property="og:description" content="Front matter é o bloco entre linhas --- no topo de um arquivo markdown. Ele guarda detalhes como título e data. Veja como ler.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-front-matter/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "O que é front matter no markdown? O bloco --- explicado", "description": "Front matter é o bloco entre linhas --- no topo de um arquivo markdown. Ele guarda detalhes como título e data. Veja como ler.", "inLanguage": "pt", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-front-matter/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/pt/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/pt/guides/">Guias</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/pt/">Início</a> › <a href="/md-reader-site/pt/guides/">Guias</a></nav>
+<article class="doc">
+<h1>O que é front matter no markdown? O bloco --- explicado</h1>
+<p class="meta">Atualizado: <time datetime="2026-12-07">2026-12-07</time></p>
+<p>O front matter é o pequeno bloco bem no topo de um arquivo markdown, entre duas linhas de três traços (<code>---</code>). Ele guarda informações sobre o documento, como seu título, data ou tags, em vez do texto que você deve ler.</p>
+<p>Ele geralmente é escrito em YAML, um formato simples de <code>nome: valor</code>. Programas como geradores de blog, aplicativos de notas e ferramentas de programação de IA o leem para decidir como lidar com o arquivo. Leitores podem basicamente ignorá-lo, mas é útil saber o que ele diz antes de alterar qualquer coisa.</p>
+<h2>Como ele se parece</h2>
+<p>Um arquivo típico começa assim:</p>
+<pre><code class="language-markdown">---
+title: Viagem para Busan
+date: 2026-11-30
+tags: [viagem, familia]
+draft: true
+---
+
+# Dia 1
+
+Pegamos o trem cedo...
+</code></pre>
+<p>Tudo entre as duas linhas de <code>---</code> é o front matter. O documento real começa após a segunda linha. Cada linha é um nome, dois pontos, um espaço e um valor. Colchetes guardam uma lista, então <code>tags</code> acima tem dois valores.</p>
+<p>O bloco só conta como front matter quando o primeiro <code>---</code> é a primeira linha exata do arquivo. Um <code>---</code> mais abaixo é apenas uma linha divisória.</p>
+<h2>Onde você vai vê-lo</h2>
+<p><strong>Sites e blogs.</strong> Construtores de sites como Jekyll e Hugo usam o front matter para decidir como cada página é construída. A <a href="https://jekyllrb.com/docs/front-matter/">documentação de front matter do Jekyll</a> usa chaves como <code>layout</code> e <code>title</code>. A <a href="https://gohugo.io/content-management/front-matter/">documentação do Hugo</a> nomeia <code>date</code>, <code>draft</code>, <code>title</code> e <code>weight</code> como os campos mais comuns, e também aceita TOML (entre linhas <code>+++</code>) e JSON em vez de YAML.</p>
+<p><strong>Notas do Obsidian.</strong> O que o Obsidian chama de <a href="https://obsidian.md/help/properties">propriedades</a> são armazenadas como YAML no topo da nota. Os padrões incluem <code>tags</code>, <code>aliases</code> (outros nomes para a nota) e <code>cssclasses</code> (estilização para uma nota). Veja nosso guia para <a href="../obsidian-notes-on-android/">ler notas do Obsidian no Android</a>.</p>
+<p><strong>Ferramentas de programação de IA.</strong> Uma habilidade do Claude Code é descrita em um arquivo <code>SKILL.md</code>, que a <a href="https://code.claude.com/docs/en/skills">documentação de habilidades</a> diz começar com front matter YAML. O campo <code>description</code> diz ao Claude quando usar a habilidade. Se alguém lhe enviar um desses arquivos, o front matter é a parte que a ferramenta lê primeiro.</p>
+<h2>Campos comuns e o que eles significam</h2>
+<p>Não há uma lista padrão única. Cada programa decide quais nomes ele entende, e outros nomes são simplesmente ignorados por ele. Estes aparecem com frequência:</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Significado usual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td>O nome do documento, geralmente mostrado em vez do nome do arquivo</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>Quando foi escrito ou publicado</td>
+</tr>
+<tr>
+<td><code>tags</code></td>
+<td>Rótulos para agrupamento e busca</td>
+</tr>
+<tr>
+<td><code>draft</code></td>
+<td><code>true</code> significa "ainda não publicado"</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>Um resumo curto, usado em resultados de busca ou menus</td>
+</tr>
+<tr>
+<td><code>layout</code></td>
+<td>Qual design de página um construtor de sites deve usar</td>
+</tr>
+</tbody>
+</table>
+<h2>Lendo sem a bagunça</h2>
+<p>Em um aplicativo de texto simples, o front matter e os símbolos do markdown aparecem crus, razão pela qual um arquivo pode parecer uma parede de traços, dois pontos e sinais de <code>#</code>. Nosso guia sobre <a href="../md-file-shows-symbols/">por que um arquivo .md mostra símbolos</a> explica o resto.</p>
+<p>O MD Reader no Android mostra o front matter como um cartão separado em vez de misturá-lo ao seu texto, e formata o restante do documento: títulos, listas, tabelas, blocos de código e listas de tarefas.</p>
+<ol>
+<li>Abra o arquivo pelo seu aplicativo Arquivos, Google Drive, um anexo de e-mail ou o menu de compartilhamento, e escolha <strong>MD Reader</strong>. Ou use <strong>Abrir arquivo</strong> no aplicativo.</li>
+<li>O front matter aparece como um cartão, mantido separado do texto que você lê.</li>
+<li>Toque em <strong>Sumário</strong> para pular entre seções de um arquivo longo.</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dmarkdown-front-matter" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a></p>
+<p>Tudo isso é gratuito. O aplicativo não tem permissão de internet, então o arquivo permanece no seu telefone.</p>
+<h2>Alterando com segurança</h2>
+<p>O front matter é lido por programas, então pequenos erros importam mais do que no texto normal:</p>
+<ul>
+<li><strong>Mantenha o espaço após os dois pontos.</strong> <code>title: Viagem</code> funciona; <code>title:Viagem</code> pode não funcionar.</li>
+<li><strong>Use espaços, não tabulações,</strong> para linhas recuadas. O YAML não aceita tabulações para indentação.</li>
+<li><strong>Coloque entre aspas valores que tenham dois pontos neles,</strong> como <code>title: "Busan: dia 1"</code>.</li>
+<li><strong>Não renomeie campos que você não escreveu.</strong> Um blog ou ferramenta pode parar de reconhecer o arquivo.</li>
+</ul>
+<p>No MD Reader, toque em <strong>Editar</strong>, depois em <strong>Editar o código Markdown</strong> para ver e alterar o front matter como texto puro. <strong>Salvar</strong> grava de volta no arquivo original. Se o arquivo veio de um computador, lembre-se de que você está editando uma cópia no seu telefone: o site ou ferramenta só vê a alteração assim que você envia o arquivo de volta. O MD Reader não sincroniza com o seu computador nem se conecta a essas ferramentas.</p>
+<p>Para o resto da sintaxe do markdown, veja o <a href="../markdown-cheat-sheet/">guia rápido de markdown</a>.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Experimente o MD Reader</strong><p>Um leitor e editor de Markdown grátis para Android. Sem conta, sem anúncios e sem permissão de internet.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dmarkdown-front-matter" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a><small>Grátis · Pro com compra única · sem anúncios</small></div></aside>
+<section class="related"><h2>Guias relacionados</h2><ul class="guides"><li><a href="/md-reader-site/pt/guides/what-is-md-file/">O que é um arquivo .md? (E como abri-lo no celular)</a><span>Um arquivo .md é um documento markdown, texto puro com formatação simples. Entenda o que é e como ler um no Android.</span></li><li><a href="/md-reader-site/pt/guides/obsidian-notes-on-android/">Como ler notas do Obsidian no Android sem o Obsidian</a><span>O cofre do Obsidian é só uma pasta de arquivos .md. Veja como abrir suas notas no Android sem instalar o app e o que muda na visualização.</span></li><li><a href="/md-reader-site/pt/guides/md-file-shows-symbols/">Por que seu arquivo .md mostra # e ** (e como resolver)</a><span>Se um arquivo markdown abre cheio de #, ** e |, ele está como texto puro. Veja como vê-lo formatado no Android.</span></li><li><a href="/md-reader-site/pt/guides/markdown-cheat-sheet/">Guia de Markdown: sintaxe básica com exemplos</a><span>Um guia rápido de markdown com exemplos copiáveis para títulos, negrito, listas, listas de tarefas, links, código e notas.</span></li><li><a href="/md-reader-site/pt/guides/edit-markdown-without-syntax/">Como editar arquivos markdown sem precisar aprender a sintaxe</a><span>Edite arquivos .md no Android como um documento comum. Digite na página formatada e os símbolos markdown são aplicados.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>O MD Reader é um leitor e editor de Markdown offline para Android.</p>
+  <p><a href="/md-reader-site/pt/guides/">Todos os guias</a> · <a href="/md-reader-site/privacy/">Política de privacidade</a> · Contato: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Idioma"><a href="/md-reader-site/guides/markdown-front-matter/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/markdown-front-matter/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-front-matter/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-front-matter/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-front-matter/" hreflang="pt" aria-current="true">Português</a></p>
+</div></footer>
+</body>
+</html>

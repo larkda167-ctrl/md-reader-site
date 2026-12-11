@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como desfazer um salvamento em Markdown e recuperar o texto · MD Reader</title>
+<meta name="description" content="Salvou por cima de um arquivo .md por engano? Tente desfazer ou recupere versões anteriores no editor, Google Drive ou Git. Veja o passo a passo.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/undo-save-markdown-file/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/undo-save-markdown-file/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/undo-save-markdown-file/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/undo-save-markdown-file/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/undo-save-markdown-file/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/undo-save-markdown-file/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/undo-save-markdown-file/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Como desfazer um salvamento em Markdown e recuperar o texto · MD Reader">
+<meta property="og:description" content="Salvou por cima de um arquivo .md por engano? Tente desfazer ou recupere versões anteriores no editor, Google Drive ou Git. Veja o passo a passo.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/undo-save-markdown-file/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Como desfazer um salvamento em Markdown e recuperar o texto", "description": "Salvou por cima de um arquivo .md por engano? Tente desfazer ou recupere versões anteriores no editor, Google Drive ou Git. Veja o passo a passo.", "inLanguage": "pt", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/pt/guides/undo-save-markdown-file/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/pt/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/pt/guides/">Guias</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/pt/">Início</a> › <a href="/md-reader-site/pt/guides/">Guias</a></nav>
+<article class="doc">
+<h1>Como desfazer um salvamento em Markdown e recuperar o texto</h1>
+<p class="meta">Atualizado: <time datetime="2026-12-04">2026-12-04</time></p>
+<p>Se o arquivo ainda estiver aberto no editor, pressione desfazer (Ctrl+Z ou Cmd+Z no Mac) até recuperar o texto antigo e salve novamente. Se você já fechou o arquivo, procure por uma versão anterior no editor usado, no seu armazenamento em nuvem ou no Git.</p>
+<p>Um arquivo Markdown é puro texto sem formatação e não armazena histórico dentro de si. O texto antigo só sobrevive se algum outro lugar guardou uma cópia; portanto, onde procurar depende de como você editou o arquivo.</p>
+<h2>Antes de tentar qualquer coisa</h2>
+<ol>
+<li><strong>Não feche o editor.</strong> Em muitos aplicativos, o histórico de desfazer é perdido assim que o arquivo é fechado.</li>
+<li><strong>Faça uma cópia do arquivo atual</strong> com outro nome, como <code>notas-atual.md</code>. Ele pode conter trechos novos que você queira manter.</li>
+<li><strong>Procure por outra cópia.</strong> Se você enviou o arquivo por e-mail ou mensagem, ou o transferiu do computador para o celular, o texto antigo pode estar lá.</li>
+</ol>
+<h2>Onde procurar</h2>
+<table>
+<thead>
+<tr>
+<th>Onde você editou ou salvou</th>
+<th>O que procurar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MD Reader no Android</td>
+<td>Histórico de versões</td>
+</tr>
+<tr>
+<td>VS Code</td>
+<td>Timeline (Linha do tempo)</td>
+</tr>
+<tr>
+<td>Obsidian</td>
+<td>File recovery</td>
+</tr>
+<tr>
+<td>Google Drive</td>
+<td>Gerenciar versões</td>
+</tr>
+<tr>
+<td>Um projeto Git</td>
+<td><code>git restore</code></td>
+</tr>
+</tbody>
+</table>
+<h2>No Android com o MD Reader</h2>
+<p>Se a alteração foi feita no <strong>MD Reader</strong>, você pode voltar para uma versão anterior gratuitamente:</p>
+<ol>
+<li>Abra o documento e toque em <strong>⋮</strong> → <strong>Histórico de versões</strong>.</li>
+<li>Toque em uma versão para visualizar seu texto.</li>
+<li>Toque em <strong>Restaurar esta versão</strong> e confirme.</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dundo-save-markdown-file" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a></p>
+<p>A versão gratuita do aplicativo mantém uma quantidade limitada de versões recentes. O MD Reader Pro, uma compra única, remove esse limite e permite comparar uma versão com o texto atual.</p>
+<p>O histórico de versões cobre apenas alterações salvas no MD Reader. Ele não consegue recuperar arquivos sobrescritos por outros aplicativos. Se o app fechou antes de você salvar, a situação é diferente: basta abrir o documento novamente e o MD Reader oferecerá a restauração do rascunho não salvo.</p>
+<p>Se o arquivo veio de um computador, restaurá-lo altera apenas a cópia presente no seu celular. O aplicativo não faz sincronização em nuvem; portanto, envie o arquivo de volta se precisar do texto antigo no computador também.</p>
+<h2>No VS Code</h2>
+<p>O VS Code mantém um histórico local dos arquivos salvos ativado por padrão. Abra o arquivo e procure por <strong>Timeline</strong> no painel lateral do Explorer. Selecione uma entrada para ver o que mudou e use o menu da entrada para restaurar o conteúdo.</p>
+<p>Por padrão, ele mantém até 50 entradas por arquivo e ignora arquivos com mais de 256 KB, segundo a <a href="https://code.visualstudio.com/docs/editing/userinterface#_timeline-view">documentação do VS Code</a>.</p>
+<h2>No Obsidian</h2>
+<p>O Obsidian conta com um plugin integrado chamado File recovery. Ele registra capturas (snapshots) com intervalos de pelo menos cinco minutos e as armazena por sete dias, a menos que você tenha alterado essas configurações.</p>
+<ol>
+<li>Abra <strong>Settings</strong> → <strong>File recovery</strong>.</li>
+<li>Ao lado de <strong>Snapshots</strong>, selecione <strong>View</strong> e digite o nome da nota.</li>
+<li>Escolha uma captura e selecione <strong>Restore</strong>, ou <strong>Copy</strong> para colar o texto em uma nova nota.</li>
+</ol>
+<p>Os snapshots ficam salvos no próprio aparelho onde foram criados, portanto procure no dispositivo onde a nota foi editada. A <a href="https://obsidian.md/help/plugins/file-recovery">página de ajuda do Obsidian</a> traz todos os detalhes.</p>
+<h2>No Google Drive</h2>
+<p>O Google Drive pode manter versões anteriores de arquivos substituídos ou editados no mesmo local. Para arquivos como <code>.md</code>, o Google recomenda fazer isso pelo computador:</p>
+<ol>
+<li>Acesse drive.google.com e selecione o arquivo.</li>
+<li>Escolha <strong>Mais</strong> → <strong>Informações do arquivo</strong> → <strong>Gerenciar versões</strong>.</li>
+<li>Ao lado da versão que procura, clique em <strong>Mais</strong> → <strong>Fazer download</strong>.</li>
+</ol>
+<p>Não demore muito. A <a href="https://support.google.com/drive/answer/2409045">página de ajuda do Google</a> explica que versões anteriores podem ser excluídas após 30 dias ou quando houver 100 versões mais recentes. A opção <strong>Manter para sempre</strong> evita essa exclusão automática.</p>
+<h2>Em um projeto Git</h2>
+<p>O Git registra versões de um projeto, e muitos arquivos README vivem em repositórios. Ele só consegue recuperar textos que já tenham sido registrados por meio dele.</p>
+<ul>
+<li><strong>Você salvou, mas ainda não preparou (stage) nem fez commit:</strong> execute <code>git restore README.md</code>.</li>
+<li><strong>Você já fez o commit da alteração:</strong> execute <code>git log --oneline -- README.md</code> para ver a lista de commits anteriores e, em seguida, <code>git restore --source=abc1234 README.md</code> com o hash do commit desejado.</li>
+</ul>
+<p>Ambos os comandos sobrescrevem o arquivo atual, incluindo textos novos não salvos em commit. Por isso é importante fazer a cópia de segurança recomendada no início.</p>
+<h2>Se nenhuma versão for encontrada</h2>
+<p>O texto antigo pode ter sido perdido deste arquivo em específico, mas partes dele talvez existam em outro lugar: em um anexo de e-mail, em uma conversa por chat, em um backup do computador ou na conversa com a IA de onde o texto original foi gerado.</p>
+<h2>Como evitar isso no futuro</h2>
+<ul>
+<li>Antes de fazer edições grandes, salve uma cópia com outro nome. No MD Reader, toque em <strong>⋮</strong> → <strong>Salvar como…</strong>.</li>
+<li>Lembre-se de que marcar uma caixa de seleção no MD Reader salva o arquivo imediatamente. Para desfazer, basta tocar nela de novo. Saiba mais sobre <a href="../markdown-checklist-android/">listas de tarefas em Markdown no Android</a>.</li>
+<li>Se caracteres indesejados causaram o erro, você pode <a href="../edit-markdown-without-syntax/">editar sem a sintaxe Markdown</a>.</li>
+</ul>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Experimente o MD Reader</strong><p>Um leitor e editor de Markdown grátis para Android. Sem conta, sem anúncios e sem permissão de internet.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dundo-save-markdown-file" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a><small>Grátis · Pro com compra única · sem anúncios</small></div></aside>
+<section class="related"><h2>Guias relacionados</h2><ul class="guides"><li><a href="/md-reader-site/pt/guides/edit-markdown-without-syntax/">Como editar arquivos markdown sem precisar aprender a sintaxe</a><span>Edite arquivos .md no Android como um documento comum. Digite na página formatada e os símbolos markdown são aplicados.</span></li><li><a href="/md-reader-site/pt/guides/markdown-checklist-android/">Como usar checklists em markdown no Android</a><span>Marque tarefas - [ ] em arquivos .md no celular. Toque na caixa e a alteração é salva no arquivo na hora, sem precisar entrar no modo de edição.</span></li><li><a href="/md-reader-site/pt/guides/create-markdown-file-android/">Como criar um arquivo markdown (.md) no Android</a><span>Crie um arquivo .md no seu celular Android em poucos toques. Comece de uma página em branco, texto copiado ou app de texto.</span></li><li><a href="/md-reader-site/pt/guides/open-md-from-google-drive/">Como abrir arquivos .md do Google Drive no Android</a><span>O Google Drive não exibe arquivos .md formatados. Veja como abri-los corretamente em um visualizador de markdown no Android.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>O MD Reader é um leitor e editor de Markdown offline para Android.</p>
+  <p><a href="/md-reader-site/pt/guides/">Todos os guias</a> · <a href="/md-reader-site/privacy/">Política de privacidade</a> · Contato: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Idioma"><a href="/md-reader-site/guides/undo-save-markdown-file/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/undo-save-markdown-file/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/undo-save-markdown-file/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/undo-save-markdown-file/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/undo-save-markdown-file/" hreflang="pt" aria-current="true">Português</a></p>
+</div></footer>
+</body>
+</html>

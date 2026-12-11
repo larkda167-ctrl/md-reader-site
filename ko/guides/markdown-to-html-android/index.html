@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안드로이드에서 마크다운을 HTML로 변환하는 법 · MD Reader</title>
+<meta name="description" content="휴대폰에서 .md 파일을 어느 웹 브라우저에서나 열리는 HTML 파일로 바꿔 보세요. 변환하면 무엇이 바뀌는지, 앱에서 바꾸는 순서, 무료로 서식째 보여 주는 방법, 컴퓨터에서 Pandoc으로 바꾸는 방법까지 정리했습니다.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-to-html-android/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-to-html-android/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-to-html-android/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-to-html-android/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-to-html-android/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-to-html-android/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-to-html-android/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="안드로이드에서 마크다운을 HTML로 변환하는 법 · MD Reader">
+<meta property="og:description" content="휴대폰에서 .md 파일을 어느 웹 브라우저에서나 열리는 HTML 파일로 바꿔 보세요. 변환하면 무엇이 바뀌는지, 앱에서 바꾸는 순서, 무료로 서식째 보여 주는 방법, 컴퓨터에서 Pandoc으로 바꾸는 방법까지 정리했습니다.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-to-html-android/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "안드로이드에서 마크다운을 HTML로 변환하는 법", "description": "휴대폰에서 .md 파일을 어느 웹 브라우저에서나 열리는 HTML 파일로 바꿔 보세요. 변환하면 무엇이 바뀌는지, 앱에서 바꾸는 순서, 무료로 서식째 보여 주는 방법, 컴퓨터에서 Pandoc으로 바꾸는 방법까지 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-to-html-android/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/ko/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/ko/guides/">가이드</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ko&amp;referrer=utm_source%3Dsite%26utm_medium%3Dko%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Play에서 받기</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/ko/">홈</a> › <a href="/md-reader-site/ko/guides/">가이드</a></nav>
+<article class="doc">
+<h1>안드로이드에서 마크다운을 HTML로 변환하는 법</h1>
+<p class="meta">수정일: <time datetime="2026-12-08">2026-12-08</time></p>
+<p>안드로이드에서 마크다운을 HTML로 바꾸려면, HTML 내보내기를 지원하는 앱에서 <code>.md</code> 파일을 열고 <code>.html</code> 파일로 저장하면 됩니다. 이렇게 만든 파일은 마크다운 앱이 없어도 웹 브라우저에서 열리고, 제목과 목록과 표가 서식대로 보입니다.</p>
+<p>HTML은 웹 페이지를 만드는 형식입니다. 마크다운은 같은 내용을 더 간단한 기호로 적는 방식이라, 하나를 다른 하나로 바꾸는 일은 변환기가 늘 하는 일입니다.</p>
+<h2>변환하면 무엇이 바뀌나요</h2>
+<p>마크다운은 평범한 기호로 서식을 표시합니다. 변환기는 이 기호를 읽어서 브라우저가 알아듣는 HTML 태그, 즉 꺾쇠괄호로 감싼 표시로 바꿉니다.</p>
+<table>
+<thead>
+<tr>
+<th>마크다운으로 쓰면</th>
+<th>HTML에서는</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code># 주간 보고</code></td>
+<td><code>&lt;h1&gt;주간 보고&lt;/h1&gt;</code></td>
+</tr>
+<tr>
+<td><code>**완료**</code></td>
+<td><code>&lt;strong&gt;완료&lt;/strong&gt;</code></td>
+</tr>
+<tr>
+<td><code>- 우유</code></td>
+<td><code>&lt;ul&gt;&lt;li&gt;우유&lt;/li&gt;&lt;/ul&gt;</code></td>
+</tr>
+<tr>
+<td><code>[사이트](https://example.com)</code></td>
+<td><code>&lt;a href="https://example.com"&gt;사이트&lt;/a&gt;</code></td>
+</tr>
+</tbody>
+</table>
+<p>글자는 그대로이고 서식을 적는 방법만 달라집니다. 그래서 결과물은 마크다운 미리보기와 똑같이 보이지만, 마크다운을 모르는 프로그램에서도 열 수 있습니다.</p>
+<h2>HTML이 필요한 경우</h2>
+<ul>
+<li><strong>마크다운 앱이 없는 사람에게 보낼 때.</strong> 휴대폰이든 컴퓨터든 웹 브라우저는 있고, 브라우저는 <code>.html</code> 파일을 열 수 있습니다.</li>
+<li><strong>웹사이트나 블로그에 글을 올릴 때.</strong> HTML을 붙여 넣을 수 있는 편집기가 많습니다.</li>
+<li><strong>서식을 살린 사본을 남길 때.</strong> AI 답변이나 메모를 HTML로 두면 마크다운 앱 밖에서도 제목과 표가 유지됩니다.</li>
+</ul>
+<p>받는 사람도 마크다운을 쓴다면 바꿀 필요가 없습니다. <code>.md</code> 파일을 그대로 보내면 됩니다.</p>
+<h2>MD 리더로 휴대폰에서 바꾸기</h2>
+<ol>
+<li>파일 앱에서 <code>.md</code> 파일을 눌러 <strong>MD 리더</strong>로 열거나, 앱에서 <strong>파일 열기</strong>를 누릅니다. ChatGPT, Claude, Gemini에서 복사한 답변이라면 <strong>붙여넣어 문서 만들기</strong>를 누르세요.</li>
+<li>문서가 제대로 보이는지 확인합니다. 읽기와 미리보기는 무료입니다.</li>
+<li><strong>⋮</strong> → <strong>HTML로 내보내기</strong>를 누릅니다.</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ko&amp;referrer=utm_source%3Dsite%26utm_medium%3Dko%26utm_campaign%3Dmarkdown-to-html-android" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Play에서 받기</span></a></p>
+<p>HTML로 내보내기는 <strong>MD 리더 Pro</strong> 기능입니다. Pro는 Google Play에서 한 번만 사면 되는 상품이고 구독이 아닙니다. Pro에서는 PDF로 내보내기도 쓸 수 있습니다.</p>
+<p>변환은 휴대폰 안에서 이뤄집니다. MD 리더에는 인터넷 권한이 없어서 문서가 어디에도 올라가지 않습니다. 다만 앱이 인터넷에 접속하지 않으므로, 읽는 동안 웹 주소로 연결된 이미지는 보이지 않습니다.</p>
+<h2>무료로 서식째 보여 주는 방법</h2>
+<p>상대가 문서를 <em>보기만</em> 하면 된다면 HTML까지 만들지 않아도 됩니다. MD 리더에서 무료로 쓸 수 있는 방법입니다.</p>
+<ul>
+<li><strong>공유 → 이미지로 공유</strong>는 문서를 화면 크기 페이지로 나눠 사진으로 보냅니다. 카카오톡이나 WhatsApp으로 보내기 좋습니다. 무료 버전은 한 번에 5장까지, 작은 "MD Reader" 표시가 붙습니다. 자세한 방법은 <a href="../share-markdown-as-image/">마크다운을 이미지로 공유하기</a>에 있습니다.</li>
+<li><strong>공유 → 글로 공유</strong>는 마크다운 원문을 그대로 보냅니다. 마크다운을 아는 앱이나 사람에게 맞습니다.</li>
+</ul>
+<p>어디서나 똑같이 보이고 인쇄하기 좋은 파일이 필요하면 HTML보다 PDF가 나을 수 있습니다. <a href="../markdown-to-pdf-android/">안드로이드에서 마크다운을 PDF로 바꾸는 법</a>을 참고하세요.</p>
+<h2>컴퓨터에서 Pandoc으로 바꾸기</h2>
+<p>컴퓨터에서 작업한다면 무료 문서 변환기 <a href="https://pandoc.org/getting-started.html">Pandoc</a>을 쓸 수 있습니다. 창이 따로 없는 명령줄 도구라서, 터미널(컴퓨터에 글자로 명령을 입력하는 창)에 아래처럼 입력합니다.</p>
+<pre><code>pandoc notes.md -s -o notes.html
+</code></pre>
+<p>Pandoc은 파일 확장자를 보고 형식을 알아냅니다. <code>.md</code>를 읽어서 <code>.html</code>로 씁니다. <code>-s</code> 옵션은 완전한 웹 페이지를 만들라는 뜻입니다. 이 옵션을 빼면 다른 페이지에 끼워 넣는 HTML 조각만 만들어지는데, 블로그 편집기에 붙여 넣을 때는 오히려 이쪽이 맞을 때도 있습니다.</p>
+<h2>바꾸기 전에: 원본은 남겨 두세요</h2>
+<p>HTML은 제목과 목록마다 태그가 감싸고 있어서 직접 고치기가 마크다운보다 번거롭습니다. <code>.html</code> 파일은 공유용 사본으로 생각하고, 고칠 때는 <code>.md</code> 원본을 쓰세요. 내용이 바뀌면 마크다운을 고친 뒤 다시 내보내면 됩니다.</p>
+<p>온라인 변환 사이트도 조심해서 쓰세요. 잘 바뀌긴 하지만 문서를 남의 서버에 올려야 합니다. 개인 메모나 업무 문서라면 기기 안에서 바꾸는 편이 안전합니다. 앱이 파일을 밖으로 보낼 수 있는지 확인하는 방법은 <a href="../offline-markdown-viewer/">오프라인 마크다운 뷰어 안내</a>에 있습니다.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>MD 리더 써 보기</strong><p>안드로이드용 무료 마크다운 뷰어·편집기. 회원가입, 광고, 인터넷 권한이 없습니다.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=ko&amp;referrer=utm_source%3Dsite%26utm_medium%3Dko%26utm_campaign%3Dmarkdown-to-html-android" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Google Play에서 받기</span></a><small>무료 · Pro 한 번 구매 · 광고 없음</small></div></aside>
+<section class="related"><h2>함께 보면 좋은 가이드</h2><ul class="guides"><li><a href="/md-reader-site/ko/guides/markdown-to-pdf-android/">안드로이드에서 마크다운을 PDF로 바꾸는 법</a><span>변환 사이트에 올리지 않고 휴대폰에서 .md 파일을 깔끔한 PDF로 만드세요. 안드로이드 기본 PDF 저장 기능을 씁니다.</span></li><li><a href="/md-reader-site/ko/guides/share-markdown-as-image/">마크다운 문서를 이미지로 공유하는 방법 (Android)</a><span>채팅방에 마크다운을 붙여 넣으면 기호만 잔뜩 보입니다. .md 파일이나 AI 답변을 깔끔한 이미지로 바꿔 휴대폰에서 바로 보내는 방법을 알려 드립니다.</span></li><li><a href="/md-reader-site/ko/guides/offline-markdown-viewer/">오프라인 마크다운 뷰어: &quot;인터넷 권한 없음&quot;이 중요한 이유</a><span>메모와 문서는 개인적인 것입니다. 마크다운 앱이 내 파일을 밖으로 보낼 수 있는지 확인하는 법과 진짜 오프라인 뷰어의 조건을 알려 드립니다.</span></li><li><a href="/md-reader-site/ko/guides/what-is-md-file/">.md 파일이란? 휴대폰에서 여는 방법까지</a><span>.md 파일은 간단한 기호로 서식을 표시한 텍스트 문서, 마크다운입니다. 무엇인지, 왜 많이 쓰는지, 안드로이드에서 어떻게 여는지 알려 드립니다.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD 리더는 안드로이드용 오프라인 마크다운 뷰어·편집기입니다.</p>
+  <p><a href="/md-reader-site/ko/guides/">전체 가이드</a> · <a href="/md-reader-site/ko/privacy/">개인정보처리방침</a> · 문의: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="언어"><a href="/md-reader-site/guides/markdown-to-html-android/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/markdown-to-html-android/" hreflang="ko" aria-current="true">한국어</a><a href="/md-reader-site/ja/guides/markdown-to-html-android/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-to-html-android/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-to-html-android/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>

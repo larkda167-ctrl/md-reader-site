@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocos de aviso em Markdown: crie caixas de nota e alerta · MD Reader</title>
+<meta name="description" content="Comece uma citação com &gt; [!NOTE] ou &gt; [!WARNING] para criar um bloco em markdown. Veja os cinco tipos do GitHub e erros comuns.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-callouts/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-callouts/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-callouts/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-callouts/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-callouts/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Blocos de aviso em Markdown: crie caixas de nota e alerta · MD Reader">
+<meta property="og:description" content="Comece uma citação com &gt; [!NOTE] ou &gt; [!WARNING] para criar um bloco em markdown. Veja os cinco tipos do GitHub e erros comuns.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-callouts/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Blocos de aviso em Markdown: crie caixas de nota e alerta", "description": "Comece uma citação com > [!NOTE] ou > [!WARNING] para criar um bloco em markdown. Veja os cinco tipos do GitHub e erros comuns.", "inLanguage": "pt", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-callouts/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/pt/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/pt/guides/">Guias</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/pt/">Início</a> › <a href="/md-reader-site/pt/guides/">Guias</a></nav>
+<article class="doc">
+<h1>Blocos de aviso em Markdown: crie caixas de nota e alerta</h1>
+<p class="meta">Atualizado: <time datetime="2026-12-03">2026-12-03</time></p>
+<p>Para criar um bloco de aviso em markdown, comece uma citação com um tipo entre colchetes, como <code>&gt; [!NOTE]</code> ou <code>&gt; [!WARNING]</code>, e escreva seu texto na linha seguinte, também começando com <code>&gt;</code>. Aplicativos compatíveis mostram isso como uma caixa destacada. Outros aplicativos geralmente mostram uma citação comum com o texto <code>[!NOTE]</code> ainda visível.</p>
+<p>Os blocos de aviso também são chamados de alertas ou admoestações. Eles são um acréscimo ao markdown e não parte do formato original, portanto os detalhes variam entre os aplicativos.</p>
+<h2>A sintaxe básica</h2>
+<pre><code class="language-markdown">&gt; [!WARNING]
+&gt; Faça backup das suas fotos antes de redefinir o telefone.
+</code></pre>
+<p>Há duas partes:</p>
+<ul>
+<li><strong>O marcador:</strong> <code>[!WARNING]</code> fica na primeira linha da citação. O ponto de exclamação é obrigatório.</li>
+<li><strong>O texto:</strong> cada linha seguinte começa com <code>&gt;</code>. Texto em negrito, links e listas funcionam aqui como em uma citação normal.</li>
+</ul>
+<p>Para um segundo parágrafo dentro da mesma caixa, coloque uma linha contendo apenas <code>&gt;</code> entre os dois:</p>
+<pre><code class="language-markdown">&gt; [!NOTE]
+&gt; O escritório está fechado na sexta-feira.
+&gt;
+&gt; O e-mail ainda é respondido.
+</code></pre>
+<h2>Os cinco tipos no GitHub</h2>
+<p>O <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">guia de formatação</a> do GitHub lista cinco tipos. O site de documentação da Microsoft usa os mesmos cinco nomes.</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Use para</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[!NOTE]</code></td>
+<td>Algo que vale a pena saber, mesmo para quem lê superficialmente</td>
+</tr>
+<tr>
+<td><code>[!TIP]</code></td>
+<td>Um conselho que facilita uma tarefa</td>
+</tr>
+<tr>
+<td><code>[!IMPORTANT]</code></td>
+<td>Algo que o leitor precisa para ter sucesso</td>
+</tr>
+<tr>
+<td><code>[!WARNING]</code></td>
+<td>Um problema que precisa de atenção imediata</td>
+</tr>
+<tr>
+<td><code>[!CAUTION]</code></td>
+<td>O risco ou resultado negativo de uma ação</td>
+</tr>
+</tbody>
+</table>
+<p>Se você não sabe onde seu arquivo será lido, fique com estes cinco.</p>
+<h2>O que é diferente no Obsidian</h2>
+<p>O Obsidian, um aplicativo de anotações, usa a mesma forma básica e adiciona mais recursos. De acordo com sua <a href="https://obsidian.md/help/callouts">página de blocos de aviso</a>:</p>
+<ul>
+<li><strong>Mais tipos:</strong> por exemplo, <code>info</code>, <code>todo</code>, <code>success</code>, <code>question</code>, <code>danger</code> e <code>example</code>. Um tipo desconhecido é mostrado como uma nota.</li>
+<li><strong>Seu próprio título:</strong> o texto após o marcador se torna o título, como em <code>&gt; [!tip] Antes de começar</code>.</li>
+<li><strong>Recolhimento:</strong> um <code>-</code> logo após o marcador inicia a caixa fechada, e um <code>+</code> a inicia aberta, mas recolhível.</li>
+</ul>
+<p>O guia do GitHub não descreve nenhum desses extras. Se uma nota precisar funcionar em ambos os lugares, coloque o marcador sozinho em sua linha e faça do título a primeira frase do texto.</p>
+<h2>Por que seu bloco de aviso não aparece como uma caixa</h2>
+<p>Verifique estes itens em ordem:</p>
+<ol>
+<li><strong>O ponto de exclamação está ausente.</strong> <code>[NOTE]</code> é apenas texto entre colchetes. Precisa ser <code>[!NOTE]</code>.</li>
+<li><strong>O <code>&gt;</code> está ausente.</strong> Tanto o marcador quanto o texto precisam dele.</li>
+<li><strong>Há texto após o marcador.</strong> Fora do Obsidian, tente movê-lo para a próxima linha.</li>
+<li><strong>O tipo não é compatível.</strong> Troque-o por um dos cinco acima.</li>
+<li><strong>Ele está dentro de outro elemento.</strong> O GitHub diz que seus alertas não podem ser aninhados dentro de outros elementos, portanto, tire a caixa da lista ou citação.</li>
+</ol>
+<p>Se tudo isso estiver correto, o aplicativo provavelmente não é compatível com blocos de aviso. O texto ainda é legível como uma citação, então nada é perdido.</p>
+<h2>Use-os com moderação</h2>
+<p>Uma página cheia de caixas coloridas é uma página onde nenhuma delas se destaca. O GitHub recomenda um ou dois por artigo e desaconselha colocá-los um após o outro. Mantenha cada um com uma ou duas frases. Para fontes e observações paralelas, <a href="../markdown-footnotes/">uma nota de rodapé</a> é mais discreta.</p>
+<h2>Lendo e editando blocos de aviso no Android</h2>
+<p>O <strong>MD Reader</strong> mostra blocos de aviso como <code>&gt; [!NOTE]</code> formatados, juntamente com tabelas, listas de tarefas e blocos de código. Isso é gratuito e funciona offline.</p>
+<ul>
+<li><strong>Para ler um arquivo,</strong> toque nele no seu aplicativo de arquivos e escolha o MD Reader, ou use <strong>Abrir arquivo</strong> no aplicativo.</li>
+<li><strong>Para verificar um bloco de aviso que você escreveu,</strong> copie-o e escolha <strong>Colar como documento</strong> no menu.</li>
+</ul>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dmarkdown-callouts" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a></p>
+<p>Para adicionar um bloco de aviso, toque em <strong>Editar</strong>, mude para <strong>Editar o código Markdown</strong> e digite as linhas você mesmo. O menu <code>/</code> tem uma citação simples, mas nenhum item de bloco de aviso. <strong>Salvar</strong> grava a alteração de volta no arquivo original ou pergunta onde salvar uma cópia se o arquivo for somente leitura.</p>
+<p>Se o arquivo veio do seu computador, você está alterando apenas a cópia no seu telefone. O aplicativo não faz sincronização, então envie o arquivo de volta quando terminar. Para o restante da sintaxe, consulte o <a href="../markdown-cheat-sheet/">resumo de markdown</a>.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Experimente o MD Reader</strong><p>Um leitor e editor de Markdown grátis para Android. Sem conta, sem anúncios e sem permissão de internet.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=pt-BR&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpt%26utm_campaign%3Dmarkdown-callouts" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Disponível no Google Play</span></a><small>Grátis · Pro com compra única · sem anúncios</small></div></aside>
+<section class="related"><h2>Guias relacionados</h2><ul class="guides"><li><a href="/md-reader-site/pt/guides/markdown-cheat-sheet/">Guia de Markdown: sintaxe básica com exemplos</a><span>Um guia rápido de markdown com exemplos copiáveis para títulos, negrito, listas, listas de tarefas, links, código e notas.</span></li><li><a href="/md-reader-site/pt/guides/markdown-footnotes/">Notas de rodapé em Markdown: sintaxe e como visualizá-las</a><span>Escreva notas de rodapé em Markdown com [^1] no texto e [^1]: na própria linha. Veja a sintaxe, erros e como exibi-las.</span></li><li><a href="/md-reader-site/pt/guides/obsidian-notes-on-android/">Como ler notas do Obsidian no Android sem o Obsidian</a><span>O cofre do Obsidian é só uma pasta de arquivos .md. Veja como abrir suas notas no Android sem instalar o app e o que muda na visualização.</span></li><li><a href="/md-reader-site/pt/guides/readme-md-viewer-android/">Como ler um arquivo README.md no Android</a><span>Abra e leia arquivos README.md no seu celular Android com formatação correta, tabelas e destaque de código.</span></li><li><a href="/md-reader-site/pt/guides/edit-markdown-without-syntax/">Como editar arquivos markdown sem precisar aprender a sintaxe</a><span>Edite arquivos .md no Android como um documento comum. Digite na página formatada e os símbolos markdown são aplicados.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>O MD Reader é um leitor e editor de Markdown offline para Android.</p>
+  <p><a href="/md-reader-site/pt/guides/">Todos os guias</a> · <a href="/md-reader-site/privacy/">Política de privacidade</a> · Contato: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Idioma"><a href="/md-reader-site/guides/markdown-callouts/" hreflang="en">English</a><a href="/md-reader-site/ko/guides/markdown-callouts/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-callouts/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-callouts/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-callouts/" hreflang="pt" aria-current="true">Português</a></p>
+</div></footer>
+</body>
+</html>

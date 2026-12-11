@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown footnotes: how to write them and where they show · MD Reader</title>
+<meta name="description" content="Write a markdown footnote with [^1] in the text and [^1]: on its own line. Here&#x27;s the syntax, multi-line notes, common mistakes and how to view them.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-footnotes/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-footnotes/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-footnotes/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-footnotes/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Markdown footnotes: how to write them and where they show · MD Reader">
+<meta property="og:description" content="Write a markdown footnote with [^1] in the text and [^1]: on its own line. Here&#x27;s the syntax, multi-line notes, common mistakes and how to view them.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Markdown footnotes: how to write them and where they show", "description": "Write a markdown footnote with [^1] in the text and [^1]: on its own line. Here's the syntax, multi-line notes, common mistakes and how to view them.", "inLanguage": "en", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-footnotes/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/guides/">Guides</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/">Home</a> › <a href="/md-reader-site/guides/">Guides</a></nav>
+<article class="doc">
+<h1>Markdown footnotes: how to write them and where they show</h1>
+<p class="meta">Updated: <time datetime="2026-11-30">2026-11-30</time></p>
+<p>To add a footnote in markdown, put a marker like <code>[^1]</code> where the note belongs and write the note itself on its own line starting with <code>[^1]:</code>. An app that supports footnotes shows a small superscript number in the text and collects the notes at the bottom of the document, no matter where you wrote them in the file.</p>
+<p>Footnotes are handy for sources, side remarks and definitions that would interrupt a sentence. They aren't part of the original markdown, though, so not every app understands them. This guide covers the syntax, the mistakes that break it, and how to read footnotes properly on an Android phone.</p>
+<h2>The basic syntax</h2>
+<p>A footnote has two parts: the <strong>marker</strong> in your sentence and the <strong>definition</strong> somewhere else in the file.</p>
+<pre><code class="language-markdown">The library closes early in winter.[^1]
+
+[^1]: From the library's opening hours page.
+</code></pre>
+<p>The marker goes straight after the word or punctuation, with no space. The definition starts at the beginning of a line, with the same label followed by a colon and a space.</p>
+<p>GitHub's <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">writing and formatting guide</a> notes that where you put the definition doesn't change where it appears: you can write it right under the paragraph and it will still be shown at the bottom. Many people keep definitions next to the sentence while drafting, because that's easier to edit, and let the app do the moving.</p>
+<h2>Notes that run over several lines</h2>
+<p>To start a new line inside a footnote, GitHub's guide says to end the line with two spaces:</p>
+<pre><code class="language-markdown">A footnote can be longer.[^2]
+
+[^2]: First line of the note.  
+This is the second line.
+</code></pre>
+<p>The two trailing spaces are invisible, which makes them easy to lose. Some editors delete spaces at the end of lines automatically. If your second line runs into the first, that's usually why.</p>
+<h2>Common mistakes</h2>
+<p>Most broken footnotes come from one of these:</p>
+<ul>
+<li><strong>A loose marker.</strong> Attach the marker to the word it belongs to: write <code>word[^1]</code>, not <code>word [^1]</code>.</li>
+<li><strong>Labels that don't match.</strong> <code>[^1]</code> in the text needs <code>[^1]:</code> in the definition. A typo leaves the marker as plain text.</li>
+<li><strong>A missing definition.</strong> A marker with no note is shown as written, square brackets and all.</li>
+<li><strong>No colon.</strong> <code>[^1] My note</code> is not a definition. It needs <code>[^1]: My note</code>.</li>
+<li><strong>The wrong place.</strong> GitHub's guide states that footnotes are not supported in wikis, even though they work in other GitHub markdown.</li>
+</ul>
+<p>If you see <code>[^1]</code> printed literally in a document, check these first. If everything looks right, the app you're using probably doesn't support footnotes. When a whole file shows raw <code>#</code> and <code>**</code> symbols, the cause is different: see <a href="../md-file-shows-symbols/">why a .md file shows symbols</a>.</p>
+<h2>When to use a footnote</h2>
+<p>Footnotes work best for things a reader might want but doesn't need right away:</p>
+<ul>
+<li>a source for a number or quote</li>
+<li>a short definition of a term</li>
+<li>an aside that would break the flow of the paragraph</li>
+</ul>
+<p>For anything the reader must see, such as a warning, a footnote is the wrong tool. A callout like <code>&gt; [!WARNING]</code> keeps it in view. The <a href="../markdown-cheat-sheet/">markdown cheat sheet</a> shows both.</p>
+<h2>Reading footnotes on an Android phone</h2>
+<p>Plain text apps and many file viewers show footnotes as raw <code>[^1]</code> text. To see them formatted:</p>
+<ol>
+<li>Open the <code>.md</code> file in <strong>MD Reader</strong>: tap it in your Files app, Downloads or Google Drive and choose MD Reader, or use <strong>Open file</strong> in the app.</li>
+<li>To check a snippet you're writing, copy it and use <strong>Paste as document</strong>.</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dmarkdown-footnotes" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a></p>
+<p>Footnotes are rendered as part of GitHub Flavored Markdown, along with tables, checklists and code blocks. This is free and works offline: the app has no internet permission, so your notes never leave the phone. <strong>Find in document</strong> helps when you're looking for a particular note in a long file.</p>
+<p>To change a note, tap <strong>Edit</strong>. The slash menu offers headings, lists, tables and more but has no footnote item, so to add a new footnote, switch to <strong>Edit markdown source</strong> and type the marker and definition yourself. <strong>Save</strong> writes the change back to the original file. More on this in <a href="../edit-markdown-without-syntax/">editing markdown without the syntax</a>.</p>
+<p>One thing to keep in mind: if the file lives on your computer and you edit a copy on the phone, only that copy changes. The app doesn't sync, so send the file back when you're done.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Try MD Reader</strong><p>A free markdown viewer and editor for Android. No account, no ads, no internet permission.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dmarkdown-footnotes" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a><small>Free · Pro one-time purchase · no ads</small></div></aside>
+<section class="related"><h2>Related guides</h2><ul class="guides"><li><a href="/md-reader-site/guides/markdown-cheat-sheet/">Markdown cheat sheet: the basic syntax with examples</a><span>A short markdown cheat sheet with copyable examples for headings, bold, lists, checklists, links, code, tables, callouts and footnotes.</span></li><li><a href="/md-reader-site/guides/md-file-shows-symbols/">Why your .md file shows # and ** symbols (and how to fix it)</a><span>If a markdown file opens full of #, ** and | characters, it&#x27;s being shown as plain text. Here&#x27;s how to see it formatted on Android.</span></li><li><a href="/md-reader-site/guides/edit-markdown-without-syntax/">How to edit a markdown file without learning markdown</a><span>Edit .md files on Android like a normal document. Type on the formatted page and the markdown symbols are written for you.</span></li><li><a href="/md-reader-site/guides/obsidian-notes-on-android/">How to read Obsidian notes on Android without Obsidian</a><span>An Obsidian vault is just a folder of .md files, so any markdown reader can open your notes on Android. Here&#x27;s how, and what looks different.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD Reader is an offline markdown viewer and editor for Android.</p>
+  <p><a href="/md-reader-site/guides/">All guides</a> · <a href="/md-reader-site/privacy/">Privacy policy</a> · Contact: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Language"><a href="/md-reader-site/guides/markdown-footnotes/" hreflang="en" aria-current="true">English</a><a href="/md-reader-site/ko/guides/markdown-footnotes/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-footnotes/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-footnotes/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-footnotes/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is front matter in markdown? The --- block explained · MD Reader</title>
+<meta name="description" content="Front matter is the block between --- lines at the top of a markdown file. It holds details like title, date and tags. Here&#x27;s how to read it safely.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-front-matter/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-front-matter/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-front-matter/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-front-matter/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is front matter in markdown? The --- block explained · MD Reader">
+<meta property="og:description" content="Front matter is the block between --- lines at the top of a markdown file. It holds details like title, date and tags. Here&#x27;s how to read it safely.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What is front matter in markdown? The --- block explained", "description": "Front matter is the block between --- lines at the top of a markdown file. It holds details like title, date and tags. Here's how to read it safely.", "inLanguage": "en", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-front-matter/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/guides/">Guides</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/">Home</a> › <a href="/md-reader-site/guides/">Guides</a></nav>
+<article class="doc">
+<h1>What is front matter in markdown? The --- block explained</h1>
+<p class="meta">Updated: <time datetime="2026-12-07">2026-12-07</time></p>
+<p>Front matter is the short block at the very top of a markdown file, between two lines of three dashes (<code>---</code>). It holds facts about the document, such as its title, date or tags, rather than the text you're meant to read.</p>
+<p>It's usually written in YAML, a simple <code>name: value</code> format. Programs like blog builders, note apps and AI coding tools read it to decide how to handle the file. Readers can mostly skip it, but it's useful to know what it says before you change anything.</p>
+<h2>What it looks like</h2>
+<p>A typical file starts like this:</p>
+<pre><code class="language-markdown">---
+title: Trip to Busan
+date: 2026-11-30
+tags: [travel, family]
+draft: true
+---
+
+# Day 1
+
+We took the early train...
+</code></pre>
+<p>Everything between the two <code>---</code> lines is front matter. The real document starts after the second line. Each line is a name, a colon, a space and a value. Square brackets hold a list, so <code>tags</code> above has two values.</p>
+<p>The block only counts as front matter when the first <code>---</code> is the very first line of the file. A <code>---</code> further down is just a divider line.</p>
+<h2>Where you'll see it</h2>
+<p><strong>Websites and blogs.</strong> Site builders such as Jekyll and Hugo use front matter to decide how each page is built. Jekyll's <a href="https://jekyllrb.com/docs/front-matter/">front matter documentation</a> uses keys like <code>layout</code> and <code>title</code>. Hugo's <a href="https://gohugo.io/content-management/front-matter/">documentation</a> names <code>date</code>, <code>draft</code>, <code>title</code> and <code>weight</code> as the most common fields, and also accepts TOML (between <code>+++</code> lines) and JSON instead of YAML.</p>
+<p><strong>Obsidian notes.</strong> What Obsidian calls <a href="https://obsidian.md/help/properties">properties</a> are stored as YAML at the top of the note. The default ones include <code>tags</code>, <code>aliases</code> (other names for the note) and <code>cssclasses</code> (styling for one note). See our guide to <a href="../obsidian-notes-on-android/">reading Obsidian notes on Android</a>.</p>
+<p><strong>AI coding tools.</strong> A Claude Code skill is described in a <code>SKILL.md</code> file, which the <a href="https://code.claude.com/docs/en/skills">skills documentation</a> says begins with YAML front matter. The <code>description</code> field tells Claude when to use the skill. If someone sends you one of these files, the front matter is the part the tool reads first.</p>
+<h2>Common fields and what they mean</h2>
+<p>There's no single standard list. Each program decides which names it understands, and other names are simply ignored by it. These come up often:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Usually means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td>The document's name, often shown instead of the file name</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>When it was written or published</td>
+</tr>
+<tr>
+<td><code>tags</code></td>
+<td>Labels for grouping and search</td>
+</tr>
+<tr>
+<td><code>draft</code></td>
+<td><code>true</code> means "not published yet"</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>A short summary, used in search results or menus</td>
+</tr>
+<tr>
+<td><code>layout</code></td>
+<td>Which page design a site builder should use</td>
+</tr>
+</tbody>
+</table>
+<h2>Reading it without the clutter</h2>
+<p>In a plain text app, front matter and markdown symbols are all shown raw, which is why a file can look like a wall of dashes, colons and <code>#</code> signs. Our guide to <a href="../md-file-shows-symbols/">why a .md file shows symbols</a> explains the rest.</p>
+<p>MD Reader on Android shows front matter as a separate card instead of mixing it into your text, and formats the rest of the document: headings, lists, tables, code blocks and checklists.</p>
+<ol>
+<li>Open the file from your Files app, Google Drive, an email attachment or the share menu, and choose <strong>MD Reader</strong>. Or use <strong>Open file</strong> in the app.</li>
+<li>The front matter appears as a card, kept apart from the text you read.</li>
+<li>Tap <strong>Contents</strong> to jump between sections of a long file.</li>
+</ol>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dmarkdown-front-matter" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a></p>
+<p>All of this is free. The app has no internet permission, so the file stays on your phone.</p>
+<h2>Changing it safely</h2>
+<p>Front matter is read by programs, so small mistakes matter more than in normal text:</p>
+<ul>
+<li><strong>Keep the space after the colon.</strong> <code>title: Trip</code> works; <code>title:Trip</code> may not.</li>
+<li><strong>Use spaces, not tabs,</strong> for indented lines. YAML doesn't accept tabs for indentation.</li>
+<li><strong>Put quotes around values with a colon in them,</strong> like <code>title: "Busan: day 1"</code>.</li>
+<li><strong>Don't rename fields you didn't write.</strong> A blog or tool may stop recognising the file.</li>
+</ul>
+<p>In MD Reader, tap <strong>Edit</strong>, then <strong>Edit markdown source</strong> to see and change the front matter as raw text. <strong>Save</strong> writes back to the original file. If the file came from a computer, remember you're editing a copy on your phone: the website or tool only sees the change once you send the file back. MD Reader doesn't sync with your computer or connect to these tools.</p>
+<p>For the rest of the markdown syntax, see the <a href="../markdown-cheat-sheet/">markdown cheat sheet</a>.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Try MD Reader</strong><p>A free markdown viewer and editor for Android. No account, no ads, no internet permission.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dmarkdown-front-matter" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a><small>Free · Pro one-time purchase · no ads</small></div></aside>
+<section class="related"><h2>Related guides</h2><ul class="guides"><li><a href="/md-reader-site/guides/what-is-md-file/">What is a .md file? (And how to open one on your phone)</a><span>A .md file is a markdown document, plain text with simple formatting symbols. Here&#x27;s what that means and how to read one on Android.</span></li><li><a href="/md-reader-site/guides/obsidian-notes-on-android/">How to read Obsidian notes on Android without Obsidian</a><span>An Obsidian vault is just a folder of .md files, so any markdown reader can open your notes on Android. Here&#x27;s how, and what looks different.</span></li><li><a href="/md-reader-site/guides/md-file-shows-symbols/">Why your .md file shows # and ** symbols (and how to fix it)</a><span>If a markdown file opens full of #, ** and | characters, it&#x27;s being shown as plain text. Here&#x27;s how to see it formatted on Android.</span></li><li><a href="/md-reader-site/guides/markdown-cheat-sheet/">Markdown cheat sheet: the basic syntax with examples</a><span>A short markdown cheat sheet with copyable examples for headings, bold, lists, checklists, links, code, tables, callouts and footnotes.</span></li><li><a href="/md-reader-site/guides/edit-markdown-without-syntax/">How to edit a markdown file without learning markdown</a><span>Edit .md files on Android like a normal document. Type on the formatted page and the markdown symbols are written for you.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD Reader is an offline markdown viewer and editor for Android.</p>
+  <p><a href="/md-reader-site/guides/">All guides</a> · <a href="/md-reader-site/privacy/">Privacy policy</a> · Contact: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Language"><a href="/md-reader-site/guides/markdown-front-matter/" hreflang="en" aria-current="true">English</a><a href="/md-reader-site/ko/guides/markdown-front-matter/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-front-matter/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-front-matter/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-front-matter/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>

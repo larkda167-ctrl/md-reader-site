@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown callouts: how to write note and warning boxes · MD Reader</title>
+<meta name="description" content="Start a quote with &gt; [!NOTE] or &gt; [!WARNING] to make a markdown callout. See the five GitHub types, what differs in Obsidian, and common mistakes.">
+<link rel="canonical" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/">
+<link rel="alternate" hreflang="en" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/"><link rel="alternate" hreflang="ko" href="https://larkda167-ctrl.github.io/md-reader-site/ko/guides/markdown-callouts/"><link rel="alternate" hreflang="ja" href="https://larkda167-ctrl.github.io/md-reader-site/ja/guides/markdown-callouts/"><link rel="alternate" hreflang="es" href="https://larkda167-ctrl.github.io/md-reader-site/es/guides/markdown-callouts/"><link rel="alternate" hreflang="pt" href="https://larkda167-ctrl.github.io/md-reader-site/pt/guides/markdown-callouts/"><link rel="alternate" hreflang="x-default" href="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Markdown callouts: how to write note and warning boxes · MD Reader">
+<meta property="og:description" content="Start a quote with &gt; [!NOTE] or &gt; [!WARNING] to make a markdown callout. See the five GitHub types, what differs in Obsidian, and common mistakes.">
+<meta property="og:url" content="https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/">
+<meta property="og:image" content="https://larkda167-ctrl.github.io/md-reader-site/assets/icon.png">
+<meta name="theme-color" content="#1f6feb">
+<meta name="google-site-verification" content="fiG8ozzZEvzf3k3mMkv375w0ivzqAwI78hNHG3-MmSM">
+<link rel="icon" href="/md-reader-site/assets/icon.png">
+<link rel="stylesheet" href="/md-reader-site/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Markdown callouts: how to write note and warning boxes", "description": "Start a quote with > [!NOTE] or > [!WARNING] to make a markdown callout. See the five GitHub types, what differs in Obsidian, and common mistakes.", "inLanguage": "en", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://larkda167-ctrl.github.io/md-reader-site/guides/markdown-callouts/", "author": {"@type": "Organization", "name": "MD Reader"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/md-reader-site/"><img src="/md-reader-site/assets/icon.png" alt="" width="28" height="28">MD Reader</a>
+  <nav><a href="/md-reader-site/guides/">Guides</a><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dheader" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a></nav>
+</div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/md-reader-site/">Home</a> › <a href="/md-reader-site/guides/">Guides</a></nav>
+<article class="doc">
+<h1>Markdown callouts: how to write note and warning boxes</h1>
+<p class="meta">Updated: <time datetime="2026-12-03">2026-12-03</time></p>
+<p>To make a callout in markdown, start a quote with a type in square brackets, such as <code>&gt; [!NOTE]</code> or <code>&gt; [!WARNING]</code>, and write your text on the next line, also starting with <code>&gt;</code>. Apps that support callouts show it as a highlighted box. Other apps usually show an ordinary quote with the <code>[!NOTE]</code> text still visible.</p>
+<p>Callouts are also called alerts or admonitions. They're an addition to markdown rather than part of the original format, so the details vary between apps.</p>
+<h2>The basic syntax</h2>
+<pre><code class="language-markdown">&gt; [!WARNING]
+&gt; Back up your photos before you reset the phone.
+</code></pre>
+<p>There are two parts:</p>
+<ul>
+<li><strong>The marker:</strong> <code>[!WARNING]</code> goes on the first line of the quote. The exclamation mark is required.</li>
+<li><strong>The text:</strong> every following line starts with <code>&gt;</code>. Bold text, links and lists work here as they do in a normal quote.</li>
+</ul>
+<p>For a second paragraph inside the same box, put a line with only <code>&gt;</code> between the two:</p>
+<pre><code class="language-markdown">&gt; [!NOTE]
+&gt; The office is closed on Friday.
+&gt;
+&gt; Email is still answered.
+</code></pre>
+<h2>The five types on GitHub</h2>
+<p>GitHub's <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">formatting guide</a> lists five types. Microsoft's documentation site uses the same five names.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[!NOTE]</code></td>
+<td>Something worth knowing, even for people who skim</td>
+</tr>
+<tr>
+<td><code>[!TIP]</code></td>
+<td>Advice that makes a task easier</td>
+</tr>
+<tr>
+<td><code>[!IMPORTANT]</code></td>
+<td>Something the reader needs in order to succeed</td>
+</tr>
+<tr>
+<td><code>[!WARNING]</code></td>
+<td>A problem that needs attention right away</td>
+</tr>
+<tr>
+<td><code>[!CAUTION]</code></td>
+<td>The risk or bad result of an action</td>
+</tr>
+</tbody>
+</table>
+<p>If you don't know where your file will be read, stay with these five.</p>
+<h2>What's different in Obsidian</h2>
+<p>Obsidian, a note-taking app, uses the same basic form and adds more. According to its <a href="https://obsidian.md/help/callouts">callouts page</a>:</p>
+<ul>
+<li><strong>More types:</strong> for example <code>info</code>, <code>todo</code>, <code>success</code>, <code>question</code>, <code>danger</code> and <code>example</code>. An unknown type is shown as a note.</li>
+<li><strong>Your own title:</strong> text after the marker becomes the title, as in <code>&gt; [!tip] Before you start</code>.</li>
+<li><strong>Folding:</strong> a <code>-</code> right after the marker starts the box closed, and a <code>+</code> starts it open but foldable.</li>
+</ul>
+<p>GitHub's guide doesn't describe any of these extras. If a note has to work in both places, put the marker alone on its line and make the title the first sentence of the text.</p>
+<h2>Why your callout doesn't show as a box</h2>
+<p>Check these in order:</p>
+<ol>
+<li><strong>The exclamation mark is missing.</strong> <code>[NOTE]</code> is just text in brackets. It needs to be <code>[!NOTE]</code>.</li>
+<li><strong>The <code>&gt;</code> is missing.</strong> Both the marker and the text need it.</li>
+<li><strong>Text follows the marker.</strong> Outside Obsidian, try moving it to the next line.</li>
+<li><strong>The type isn't supported.</strong> Swap it for one of the five above.</li>
+<li><strong>It's inside something else.</strong> GitHub says its alerts can't be nested within other elements, so move the box out of the list or quote.</li>
+</ol>
+<p>If all of that is right, the app probably doesn't support callouts. The text is still readable as a quote, so nothing is lost.</p>
+<h2>Use them sparingly</h2>
+<p>A page full of colored boxes is a page where none of them stands out. GitHub recommends one or two per article and advises against placing them one after another. Keep each one to a sentence or two. For sources and side remarks, <a href="../markdown-footnotes/">a footnote</a> is quieter.</p>
+<h2>Reading and editing callouts on Android</h2>
+<p><strong>MD Reader</strong> shows callouts like <code>&gt; [!NOTE]</code> formatted, along with tables, checklists and code blocks. This is free and works offline.</p>
+<ul>
+<li><strong>To read a file,</strong> tap it in your Files app and choose MD Reader, or use <strong>Open file</strong> in the app.</li>
+<li><strong>To check a callout you've written,</strong> copy it and choose <strong>Paste as document</strong> from the menu.</li>
+</ul>
+<p class="inline-cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dmarkdown-callouts" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a></p>
+<p>To add a callout, tap <strong>Edit</strong>, switch to <strong>Edit markdown source</strong> and type the lines yourself. The <code>/</code> menu has a plain quote but no callout item. <strong>Save</strong> writes the change back to the original file, or asks where to save a copy if the file is read-only.</p>
+<p>If the file came from your computer, you're changing only the copy on your phone. The app doesn't sync, so send the file back when you're done. For the rest of the syntax, see the <a href="../markdown-cheat-sheet/">markdown cheat sheet</a>.</p>
+</article>
+<aside class="cta"><img src="/md-reader-site/assets/icon.png" alt="" width="56" height="56"><div><strong>Try MD Reader</strong><p>A free markdown viewer and editor for Android. No account, no ads, no internet permission.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.larkd.mdreader&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den%26utm_campaign%3Dmarkdown-callouts" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11-6.3-2.2-2.1zm3.5-3.4-2.4-1.4-2.4 2.3 2.4 2.3 2.4-1.4c.9-.5.9-1.3 0-1.8zM6.6 2.3l8.8 8.4 2.2-2.1-11-6.3z"/></svg><span>Get it on Google Play</span></a><small>Free · Pro one-time purchase · no ads</small></div></aside>
+<section class="related"><h2>Related guides</h2><ul class="guides"><li><a href="/md-reader-site/guides/markdown-cheat-sheet/">Markdown cheat sheet: the basic syntax with examples</a><span>A short markdown cheat sheet with copyable examples for headings, bold, lists, checklists, links, code, tables, callouts and footnotes.</span></li><li><a href="/md-reader-site/guides/markdown-footnotes/">Markdown footnotes: how to write them and where they show</a><span>Write a markdown footnote with [^1] in the text and [^1]: on its own line. Here&#x27;s the syntax, multi-line notes, common mistakes and how to view them.</span></li><li><a href="/md-reader-site/guides/obsidian-notes-on-android/">How to read Obsidian notes on Android without Obsidian</a><span>An Obsidian vault is just a folder of .md files, so any markdown reader can open your notes on Android. Here&#x27;s how, and what looks different.</span></li><li><a href="/md-reader-site/guides/readme-md-viewer-android/">How to read a README.md file on Android</a><span>Read README.md files from GitHub projects, downloads or zip files on your Android phone, with formatted headings, tables and highlighted code.</span></li><li><a href="/md-reader-site/guides/edit-markdown-without-syntax/">How to edit a markdown file without learning markdown</a><span>Edit .md files on Android like a normal document. Type on the formatted page and the markdown symbols are written for you.</span></li></ul></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>MD Reader is an offline markdown viewer and editor for Android.</p>
+  <p><a href="/md-reader-site/guides/">All guides</a> · <a href="/md-reader-site/privacy/">Privacy policy</a> · Contact: <a href="mailto:larkda167@gmail.com">larkda167@gmail.com</a></p>
+  <p class="langs" aria-label="Language"><a href="/md-reader-site/guides/markdown-callouts/" hreflang="en" aria-current="true">English</a><a href="/md-reader-site/ko/guides/markdown-callouts/" hreflang="ko">한국어</a><a href="/md-reader-site/ja/guides/markdown-callouts/" hreflang="ja">日本語</a><a href="/md-reader-site/es/guides/markdown-callouts/" hreflang="es">Español</a><a href="/md-reader-site/pt/guides/markdown-callouts/" hreflang="pt">Português</a></p>
+</div></footer>
+</body>
+</html>
